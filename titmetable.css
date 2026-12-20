@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+.wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+}
+
+th, td {
+    border: 2px solid #09191f;
+    padding: 12px;
+    margin: 4px;
+    text-align: center;
+}
+
+th {
+    background: #264653;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background: #e9f5f3;
+}
+
+.break {
+    background: #f4a261;
+    font-weight: bold;
+}
+
+.lab {
+    background: #2a9d8f;
+    color: #fff;
+}

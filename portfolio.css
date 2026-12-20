@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Lora&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lora', serif;
+    line-height: 1.6;
+    color: #222;
+    background: #f6f7fb;
+}
+
+header {
+    background: #1d3557;
+    color: #fff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+h1, h2, h3, nav a {
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    background: #457b9d;
+    padding: 0.8rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    background: #1d3557;
+    transform: translateY(-2px);
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 1rem;
+}
+
+section {
+    background: #fff;
+    margin: 1rem 0;
+    padding: 1.2rem;
+    border-radius: 8px;
+}
+
+article {
+    padding: 0.6rem;
+    border-left: 4px solid #457b9d;
+    margin: 0.6rem 0;
+    transition: background 0.3s, padding-left 0.3s;
+}
+
+article:hover {
+    background: #eaf2f8;
+    padding-left: 1.2rem;
+}
+
+footer {
+    text-align: center;
+    background: #1d3557;
+    color: #fff;
+    padding: 1rem;
+}

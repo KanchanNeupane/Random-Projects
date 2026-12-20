@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f2efe9;
+    color: #1c1c1c;
+}
+
+/* Masthead */
+.masthead {
+    text-align: center;
+    padding: 1.5rem 1rem 1rem;
+    background: #fff;
+    border-bottom: 4px double #1c1c1c;
+}
+
+.masthead h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    margin: 0.2rem 0;
+}
+
+.date,
+.tagline {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* CSS Grid layout */
+.layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+        "hero hero hero side"
+        "a    b    c    side"
+        "foot foot foot foot";
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Hero with image */
+.hero {
+    grid-area: hero;
+    position: relative;
+    min-height: 380px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #264653;
+    color: #fff;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.hero:hover img {
+    transform: scale(1.05);
+}
+
+.hero-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 60px 24px 24px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+}
+
+.hero-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    margin: 0 0 8px;
+}
+
+.hero-text p {
+    margin: 0;
+    max-width: 60ch;
+}
+
+/* Sidebar dashboard */
+.side {
+    grid-area: side;
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px 20px;
+    border-top: 5px solid #e63946;
+}
+
+.side h3 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 0;
+}
+
+.stats {
+    list-style: none;
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+.stats li {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.stats strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+.stats span {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.trending {
+    padding-left: 18px;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* Story cards with images */
+.story {
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.story:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+}
+
+.story img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background: #d6d3cc;
+}
+
+.story-body {
+    padding: 16px;
+}
+
+.story-body h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 0 0 6px;
+}
+
+.story-body p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #444;
+}
+
+.a { grid-area: a; }
+.b { grid-area: b; }
+.c { grid-area: c; }
+
+footer {
+    grid-area: foot;
+    text-align: center;
+    background: #1c1c1c;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* Absolutely positioned badges */
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    background: #e63946;
+    color: #fff;
+    font: 600 0.75rem 'Inter', sans-serif;
+    padding: 5px 10px;
+    border-radius: 14px;
+}
+
+/* Tablet breakpoint */
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "hero hero"
+            "a    b"
+            "c    side"
+            "foot foot";
+    }
+
+    .hero {
+        min-height: 300px;
+    }
+}
+
+/* Mobile breakpoint */
+@media (max-width: 480px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "hero"
+            "a"
+            "b"
+            "c"
+            "side"
+            "foot";
+        padding: 12px;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 240px;
+    }
+}
